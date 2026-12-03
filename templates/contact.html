@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Contact | {{ profile.name }}{% endblock %}
+{% block content %}
+<section class="sec pagehead"><div class="wrap">
+  <p class="eyebrow">Contact</p>
+  <h1>Let’s talk</h1>
+  <p class="muted">I’m looking for Data Analyst and Data Science opportunities. Send me a message or give me a call.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="grid2">
+    <a class="card link reveal" href="mailto:{{ profile.email }}"><div class="ico">✉</div><h3>Email</h3><p class="muted">{{ profile.email }}</p></a>
+    <a class="card link reveal" href="tel:{{ profile.phone|replace('-', '')|replace(' ', '') }}"><div class="ico">☎</div><h3>Phone</h3><p class="muted">{{ profile.phone }}</p></a>
+    <a class="card link reveal" href="{{ profile.linkedin }}" target="_blank" rel="noopener"><div class="ico">in</div><h3>LinkedIn</h3><p class="muted">Connect with me</p></a>
+    <a class="card link reveal" href="{{ profile.github }}" target="_blank" rel="noopener"><div class="ico">⌥</div><h3>GitHub</h3><p class="muted">See my code and projects</p></a>
+  </div>
+  <p class="muted" style="margin-top:24px">📍 {{ profile.location }}</p>
+</div></section>
+{% endblock %}

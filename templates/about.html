@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}About | {{ profile.name }}{% endblock %}
+{% block content %}
+<section class="sec pagehead"><div class="wrap">
+  <p class="eyebrow">About me</p>
+  <h1>A little about me</h1>
+</div></section>
+
+<section class="sec"><div class="wrap two">
+  <div class="reveal">
+    <img class="about-photo" src="{{ url_for('static', filename='img/profile.jpg') }}" alt="Photo of {{ profile.name }}" width="160" height="160">
+    {% for p in about %}<p class="body">{{ p }}</p>{% endfor %}
+    <p class="chips">{% for s in soft %}<span>{{ s }}</span>{% endfor %}</p>
+    <div class="btns">
+      <a class="btn primary" href="{{ url_for('static', filename='files/Shivani_Pal_Resume.pdf') }}" download>Download resume</a>
+      <a class="btn" href="{{ url_for('contact') }}">Get in touch</a>
+    </div>
+  </div>
+  <aside class="card reveal">
+    <h3>Education</h3>
+    <ul class="timeline">
+      {% for e in education %}
+      <li><b>{{ e.title }}</b><span>{{ e.org }}</span><em>{{ e.period }}</em></li>
+      {% endfor %}
+    </ul>
+  </aside>
+</div></section>
+{% endblock %}

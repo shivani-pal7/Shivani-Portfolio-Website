@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Experience | {{ profile.name }}{% endblock %}
+{% block content %}
+<section class="sec pagehead"><div class="wrap">
+  <p class="eyebrow">Experience & education</p>
+  <h1>My journey so far</h1>
+</div></section>
+
+<section class="sec"><div class="wrap two">
+  <div>
+    <h2 class="sub">Experience</h2>
+    {% for e in experience %}
+    <div class="card reveal" style="margin-bottom:18px">
+      <div class="row"><h3>{{ e.role }}</h3><em>{{ e.period }}</em></div>
+      <p class="muted">{{ e.org }}</p>
+      <ul class="ticks">{% for p in e.points %}<li>{{ p }}</li>{% endfor %}</ul>
+    </div>
+    {% endfor %}
+  </div>
+  <div>
+    <h2 class="sub">Education</h2>
+    <div class="card reveal">
+      <ul class="timeline">
+        {% for e in education %}
+        <li><b>{{ e.title }}</b><span>{{ e.org }}</span><em>{{ e.period }}</em></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</div></section>
+{% endblock %}

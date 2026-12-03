@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Skills | {{ profile.name }}{% endblock %}
+{% block content %}
+<section class="sec pagehead"><div class="wrap">
+  <p class="eyebrow">Skills</p>
+  <h1>Tools I use</h1>
+  <p class="muted">Everything here is something I have used in my projects.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="grid3">
+    {% for g in skills %}
+    <div class="card reveal">
+      <div class="ico">{{ g.icon }}</div>
+      <h3>{{ g.group }}</h3>
+      <p class="chips">{% for i in g['items'] %}<span>{{ i }}</span>{% endfor %}</p>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="card reveal" style="margin-top:20px">
+    <h3>Professional strengths</h3>
+    <p class="chips">{% for s in soft %}<span>{{ s }}</span>{% endfor %}</p>
+  </div>
+</div></section>
+{% endblock %}

@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}Projects | {{ profile.name }}{% endblock %}
+{% block content %}
+<section class="sec pagehead"><div class="wrap">
+  <p class="eyebrow">Projects</p>
+  <h1>Things I’ve built</h1>
+  <p class="muted">From Excel dashboards to a live prediction web app.</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="grid2">
+    {% for p in projects %}
+    <article class="card proj reveal">
+      <h3>{{ p.title }}</h3>
+      <p class="muted">{{ p.summary }}</p>
+      <ul class="ticks">{% for pt in p.points %}<li>{{ pt }}</li>{% endfor %}</ul>
+      <p class="chips">{% for t in p.tools %}<span>{{ t }}</span>{% endfor %}</p>
+      <a class="btn small" href="{{ p.link }}" target="_blank" rel="noopener">{{ p.link_label }} ↗</a>
+    </article>
+    {% endfor %}
+  </div>
+</div></section>
+{% endblock %}

@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-text reveal">
+      <p class="eyebrow">Hello, I’m</p>
+      <h1>{{ profile.name }}</h1>
+      <h2 class="typed-line"><span id="typed" data-words='["Data Analyst","Data Scientist","Excel & SQL Learner","Power BI Builder"]'>Data Analyst</span><i class="caret"></i></h2>
+      <p class="lead">{{ profile.tagline }}</p>
+      <p class="muted">{{ profile.intro }}</p>
+      <div class="btns">
+        <a class="btn primary" href="{{ url_for('projects') }}">View projects</a>
+        <a class="btn" href="{{ url_for('static', filename='files/Shivani_Pal_Resume.pdf') }}" download>Download resume</a>
+        <a class="btn ghost" href="{{ url_for('contact') }}">Contact me</a>
+      </div>
+      <p class="loc">📍 {{ profile.location }}</p>
+    </div>
+    <div class="hero-card reveal">
+      <img class="avatar" src="{{ url_for('static', filename='img/profile.jpg') }}" alt="Photo of {{ profile.name }}" width="120" height="120">
+      <ul class="facts">
+        <li><b>Learning</b> Data Science, Cybrom Technology</li>
+        <li><b>Tools</b> Excel · SQL · Python · Power BI</li>
+        <li><b>Education</b> MA Political Science</li>
+        <li><b>Looking for</b> Data Analyst roles</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap stats-in">
+    {% for s in stats %}
+    <div class="stat reveal"><strong>{{ s.value }}</strong><span>{{ s.label }}</span></div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head"><h2>What I work with</h2><a href="{{ url_for('skills') }}">All skills →</a></div>
+    <div class="grid3">
+      {% for g in skills[:3] %}
+      <div class="card reveal">
+        <div class="ico">{{ g.icon }}</div>
+        <h3>{{ g.group }}</h3>
+        <p class="chips">{% for i in g['items'] %}<span>{{ i }}</span>{% endfor %}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="sec alt">
+  <div class="wrap">
+    <div class="sec-head"><h2>Featured projects</h2><a href="{{ url_for('projects') }}">All projects →</a></div>
+    <div class="grid3">
+      {% for p in projects %}
+      <article class="card reveal">
+        <h3>{{ p.title }}</h3>
+        <p class="muted">{{ p.summary }}</p>
+        <p class="chips">{% for t in p.tools %}<span>{{ t }}</span>{% endfor %}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

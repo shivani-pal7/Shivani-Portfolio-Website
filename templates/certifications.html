@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Certifications | {{ profile.name }}{% endblock %}
+{% block content %}
+<section class="sec pagehead"><div class="wrap">
+  <p class="eyebrow">Certifications</p>
+  <h1>Courses & certificates</h1>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="grid2">
+    {% for c in certs %}
+    <article class="card cert reveal">
+      {% if c.has_image %}
+      <a href="{{ url_for('static', filename='certificates/' + c.image) }}" target="_blank" rel="noopener">
+        <img src="{{ url_for('static', filename='certificates/' + c.image) }}" alt="{{ c.title }} certificate" loading="lazy">
+      </a>
+      {% else %}
+      <div class="cert-ph">🎓</div>
+      {% endif %}
+      <div>
+        <h3>{{ c.title }}</h3>
+        <p class="muted">{{ c.org }} · {{ c.date }}</p>
+        <p class="small">{{ c.detail }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</div></section>
+{% endblock %}
