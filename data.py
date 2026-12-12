@@ -117,6 +117,19 @@ PROJECTS = [
         "link": "https://github.com/shivani-pal7/data-analytics-portfolio",
         "link_label": "View on GitHub",
     },
+    {
+        "title": "StudentMind: Student Mental Health Check",
+        "tools": ["Python", "Flask", "scikit-learn", "Gemini API", "PostgreSQL", "JavaScript"],
+        "summary": "ML, NLP aur Gemini AI se student ka mental wellness score, tips aur personalised plan batane wala web app.",
+        "points": [
+            "Random Forest model (test R² 0.88) se wellness score ki prediction",
+            "NLP se student ke likhe text ka sentiment aur topics ka analysis",
+            "Gemini AI se personalised plan aur chat assistant",
+            "Signup/login, email OTP password reset, history aur admin dashboard, 3 bhashaon mein"
+        ],
+        "link": "https://student-mental-health.onrender.com",
+        "link_label": "View Website"
+    }
 ]
 
 EXPERIENCE = [
