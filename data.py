@@ -127,7 +127,7 @@ PROJECTS = [
             "Gemini AI se personalised plan aur chat assistant",
             "Signup/login, email OTP password reset, history aur admin dashboard, 3 bhashaon mein"
         ],
-        "link": "https://student-mental-health.onrender.com",
+        "link": 'https://stduent-mental-health.onrender.com',
         "link_label": "View Website"
     }
 ]
