@@ -115,3 +115,8 @@ nav a.on{color:var(--accent);background:var(--chip)}
   .theme{margin:8px 0 0}
   .hero{padding-top:40px}
 }
+
+.proj-shot{width:100%;border-radius:12px;margin-bottom:14px;display:block;border:1px solid rgba(128,128,128,.3)}
+.chips span i{margin-right:6px}
+.proj-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.proj-actions .btn i{margin-right:6px}

@@ -58,6 +58,20 @@ SOFT_SKILLS = ["Adaptability", "Critical thinking", "Attention to detail",
                "Clear communication", "Quick learner"]
 
 PROJECTS = [
+        {
+        "title": "AI Video Assistant",
+        "summary": "An AI-powered web app that understands a video and helps users get answers, summaries and key information from it.",
+        "points": [
+            "Extracts information from a video and creates a clear summary",
+            "Answers user questions about the video using AI",
+            "Built with Python and Streamlit, deployed live on Streamlit Community Cloud",
+        ],
+        "tools": ["Python", "Streamlit", "AI/LLM API"],
+        "link": "https://ai-video-assistant-n9lcwljgzckfqcvb8yqqn8.streamlit.app/",
+        "link_label": "Try the App",
+        "image": "img/ai-video-assistant.png",
+        "github": "https://github.com/shivani-pal7/AI-Video-Assistant"
+    },
     {
         "title": "CardioCheck: Heart Disease Risk Prediction",
         "tools": ["Python", "Logistic Regression", "Flask", "Web App"],

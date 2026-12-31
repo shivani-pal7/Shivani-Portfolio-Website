@@ -3,19 +3,40 @@
 {% block content %}
 <section class="sec pagehead"><div class="wrap">
   <p class="eyebrow">Projects</p>
-  <h1>Things I’ve built</h1>
+  <h1>Things I've built</h1>
   <p class="muted">From Excel dashboards to a live prediction web app.</p>
 </div></section>
 
 <section class="sec"><div class="wrap">
   <div class="grid2">
+    {% set icons = {
+      "python": "devicon-python-plain colored",
+      "flask": "devicon-flask-original",
+      "postgresql": "devicon-postgresql-plain colored",
+      "javascript": "devicon-javascript-plain colored",
+      "html": "devicon-html5-plain colored",
+      "css": "devicon-css3-plain colored",
+      "pandas": "devicon-pandas-original colored",
+      "numpy": "devicon-numpy-original colored",
+      "mysql": "devicon-mysql-original colored",
+      "git": "devicon-git-plain colored",
+      "docker": "devicon-docker-plain colored"
+    } %}
     {% for p in projects %}
     <article class="card proj reveal">
+      {% if p.image %}
+      <a href="{{ p.link }}" target="_blank" rel="noopener">
+        <img class="proj-shot" src="{{ url_for('static', filename=p.image) }}" alt="{{ p.title }} screenshot" loading="lazy">
+      </a>
+      {% endif %}
       <h3>{{ p.title }}</h3>
       <p class="muted">{{ p.summary }}</p>
       <ul class="ticks">{% for pt in p.points %}<li>{{ pt }}</li>{% endfor %}</ul>
-      <p class="chips">{% for t in p.tools %}<span>{{ t }}</span>{% endfor %}</p>
-      <a class="btn small" href="{{ p.link }}" target="_blank" rel="noopener">{{ p.link_label }} ↗</a>
+      <p class="chips">{% for t in p.tools %}<span>{% set ic = icons.get(t|lower) %}{% if ic %}<i class="{{ ic }}"></i> {% endif %}{{ t }}</span>{% endfor %}</p>
+      <div class="proj-actions">
+        <a class="btn small" href="{{ p.link }}" target="_blank" rel="noopener">{{ p.link_label }} ↗</a>
+        {% if p.github %}<a class="btn small" href="{{ p.github }}" target="_blank" rel="noopener"><i class="devicon-github-original"></i> GitHub</a>{% endif %}
+      </div>
     </article>
     {% endfor %}
   </div>
