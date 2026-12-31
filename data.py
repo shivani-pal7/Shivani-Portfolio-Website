@@ -69,7 +69,7 @@ PROJECTS = [
         "tools": ["Python", "Streamlit", "AI/LLM API"],
         "link": "https://ai-video-assistant-n9lcwljgzckfqcvb8yqqn8.streamlit.app/",
         "link_label": "Try the App",
-        "image": "img/ai-video-assistant.png",
+        "image": "img/AI Video Assistant.png",
         "github": "https://github.com/shivani-pal7/AI-Video-Assistant"
     },
     {
