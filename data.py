@@ -84,7 +84,7 @@ PROJECTS = [
         "link": "https://cardiocheck-19o0.onrender.com",
         "link_label": "Open live app",
         "github":"https://github.com/shivani-pal7/cardiocheck",
-        "image": "img/CardioCheck.png"
+        "image": "img/Cardiocheck.png"
     },
     {
             "title": "StudentMind: Student Mental Health Check",
@@ -99,7 +99,7 @@ PROJECTS = [
             "link": 'https://stduent-mental-health.onrender.com',
             "link_label": "View Website",
             "github": "https://github.com/shivani-pal7/stduent_mental_health",
-            "image":"studentmind.png"
+            "image": "img/studentmind.png"
     },
     {
         "title": "Vrinda Store Sales Analysis",
