@@ -97,7 +97,7 @@ PROJECTS = [
                 "Signup/login, email OTP password reset, history aur admin dashboard, 3 bhashaon mein"
             ],
             "link": 'https://stduent-mental-health.onrender.com',
-            "link_label": "View Website"
+            "link_label": "View Website",
             "github": "https://github.com/shivani-pal7/stduent_mental_health",
             "image":"studentmind.png"
     },
