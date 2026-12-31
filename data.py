@@ -83,7 +83,7 @@ PROJECTS = [
         ],
         "link": "https://cardiocheck-19o0.onrender.com",
         "link_label": "Open live app",
-        "github":"https://github.com/shivani-pal7/cardiocheck"
+        "github":"https://github.com/shivani-pal7/cardiocheck",
         "image": "img/CardioCheck.png"
     },
     {
@@ -100,7 +100,7 @@ PROJECTS = [
             "link_label": "View Website"
             "github": "https://github.com/shivani-pal7/stduent_mental_health",
             "image":"studentmind.png"
-        },
+    },
     {
         "title": "Vrinda Store Sales Analysis",
         "tools": ["Microsoft Excel", "Pivot Tables", "Dashboard"],
